@@ -1,0 +1,9 @@
+From: "Campus Library" <notices@library.example>
+To: student@mail.example
+Subject: Your book is due on Friday
+Date: Sat, 26 Dec 2026 09:00:00 +0800
+Authentication-Results: mx.mail.example; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello, your book is due on Friday. You can renew it at the library desk.

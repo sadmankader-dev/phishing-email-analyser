@@ -1,0 +1,12 @@
+From: "Nusa Bank Support" <alerts@account-check.example>
+To: customer@mail.example
+Reply-To: help@fast-reply.example
+Subject: URGENT: Your account will be suspended today
+Date: Sat, 26 Dec 2026 10:15:00 +0800
+Authentication-Results: mx.mail.example; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<p>Dear customer,</p>
+<p>We noticed unusual activity. Confirm your password within 24 hours.</p>
+<p><a href="http://login.account-check.example/verify">https://www.nusabank.example</a></p>

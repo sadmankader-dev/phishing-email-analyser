@@ -1,0 +1,11 @@
+From: "Campus Library" <notices@library.example>
+To: student@mail.example
+Subject: New opening hours
+Date: Sat, 26 Dec 2026 11:00:00 +0800
+Authentication-Results: mx.mail.example; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<p>Our opening hours have changed.</p>
+<p><a href="https://www.library.example/hours">library.example</a></p>
+<p><a href="https://help.library.example/contact">Contact us</a></p>

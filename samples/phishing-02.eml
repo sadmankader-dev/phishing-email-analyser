@@ -1,0 +1,28 @@
+From: "Parcel Delivery" <billing@parcel-notice.example>
+To: customer@mail.example
+Subject: Unpaid delivery fee - invoice attached
+Date: Sat, 26 Dec 2026 14:30:00 +0800
+Authentication-Results: mx.mail.example; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="SPLIT"
+
+--SPLIT
+Content-Type: text/plain; charset="utf-8"
+
+Your parcel is on hold. Open the attached invoice to pay the fee.
+
+--SPLIT
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="invoice.pdf.exe"
+Content-Transfer-Encoding: base64
+
+SGFybWxlc3MgdGVzdCB0ZXh0LCBub3QgYSByZWFsIHByb2dyYW0u
+
+--SPLIT
+Content-Type: application/pdf
+Content-Disposition: attachment; filename="terms.pdf"
+Content-Transfer-Encoding: base64
+
+SGFybWxlc3MgdGVzdCB0ZXh0LCBub3QgYSByZWFsIFBERi4=
+
+--SPLIT--
